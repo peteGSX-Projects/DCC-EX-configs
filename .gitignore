@@ -2,3 +2,6 @@
 .pio
 myWiFi.h
 ~*.xlsx
+
+# MacOS
+.DS_Store

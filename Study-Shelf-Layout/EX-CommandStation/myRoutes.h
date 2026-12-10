@@ -46,4 +46,4 @@ AUTOMATION(SHUNT_PUZZLE, "Shunt")
   ENDIF
 
 // Continue monitoring the toggle switch
-FOLLOW(SHUNT_CONTROL)
+FOLLOW(SHUNT_PUZZLE)
